@@ -16,8 +16,8 @@ export type RootStackParamList = {
     customerId: number;
   };
   CustomerForm: {
-    customerId?: number;
-  } | undefined;
+    customerId: number;
+  };
   OrderDetail: {
     orderId: number;
     openPaymentModal?: boolean;
@@ -27,7 +27,6 @@ export type RootStackParamList = {
     customerId?: number;
     initialDeliveryStatus?: DeliveryStatus;
   } | undefined;
-  Reports: undefined;
   Settings: undefined;
   BackupRestore: undefined;
   PinSetup: {

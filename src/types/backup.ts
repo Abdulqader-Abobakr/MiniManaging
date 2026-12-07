@@ -18,7 +18,9 @@ export interface RawCustomerRow {
 export interface RawOrderRow {
   id: number;
   customer_id: number;
+  order_title?: string;
   order_details: string;
+  quantity?: number;
   notes: string | null;
   total_amount: number;
   currency: string;

@@ -89,7 +89,9 @@ export interface OrderItem {
 export interface Order {
   id: number;
   customerId: number;
+  orderTitle: string;
   orderDetails: string;
+  quantity: number | null;
   notes: string | null;
   /** Stored as integer minor units (scale = 100) to avoid floating-point errors */
   totalAmount: number;
@@ -120,7 +122,9 @@ export interface OrderWithDetails extends Order, OrderFinancials {
 
 export interface CreateOrderInput {
   customerId: number;
-  orderDetails: string;
+  orderTitle: string;
+  orderDetails?: string;
+  quantity?: number | null;
   notes?: string | null;
   totalAmount: number;
   currency: CurrencyCode;
@@ -136,7 +140,9 @@ export interface CreateOrderInput {
 
 export interface UpdateOrderInput {
   customerId: number;
-  orderDetails: string;
+  orderTitle: string;
+  orderDetails?: string;
+  quantity?: number | null;
   notes?: string | null;
   totalAmount: number;
   currency: CurrencyCode;
